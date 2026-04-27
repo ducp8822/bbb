@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dịch Vụ Kiểm Nghiệm Hóa Chất Công Nghiệp</title>
+    <title>Dịch Vụ Kiểm Nghiệm Hóa Chất Công Nghiệp - Giải Pháp Toàn Diện</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,12 +14,14 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
-        /* === COLOR VARIABLES & GLOBAL STYLES === */
+        /* === COLOR VARIABLES & GLOBAL STYLES (Customized to Light Green) === */
         :root {
-            --primary-color: #003d7a;
-            --secondary-color: #f8f9fa;
-            --accent-color: #ff6b00;
-            --text-color: #333333;
+            --primary-color: #388E3C; /* Xanh lá cây đậm hơn cho chữ và điểm nhấn */
+            --primary-light: #C8E6C9; /* Xanh lá cây nhẹ cho nền và các khối */
+            --secondary-color: #F1F8E9; /* Xanh lá cây rất nhẹ cho nền phụ */
+            --accent-color: #FF9800; /* Màu cam nổi bật cho CTA, giữ nguyên sự chú ý */
+            --text-color: #212121;
+            --text-muted: #616161;
         }
 
         body {
@@ -36,13 +38,14 @@
 
         /* === TOP BAR === */
         .top-bar {
-            background-color: var(--primary-color);
-            color: #ffffff;
+            background-color: var(--primary-light);
+            color: var(--primary-color);
             font-size: 0.85rem;
             padding: 8px 0;
+            font-weight: 500;
         }
         .top-bar a {
-            color: #ffffff;
+            color: var(--primary-color);
             text-decoration: none;
             margin-right: 15px;
         }
@@ -53,7 +56,7 @@
             top: 0;
             z-index: 1020;
             background-color: #ffffff;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
         }
         .navbar-brand img {
             height: 50px;
@@ -95,7 +98,7 @@
             font-size: 1.75rem;
             margin-top: 40px;
             margin-bottom: 20px;
-            border-bottom: 2px solid var(--secondary-color);
+            border-bottom: 2px solid var(--primary-light);
             padding-bottom: 10px;
         }
         .section-img {
@@ -104,7 +107,7 @@
             object-fit: cover;
             border-radius: 8px;
             margin-bottom: 20px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.03);
         }
         ul.custom-list {
             list-style: none;
@@ -119,7 +122,7 @@
             content: '\f058'; /* Check-circle icon */
             font-family: 'Font Awesome 6 Free';
             font-weight: 900;
-            color: #28a745;
+            color: var(--primary-color); /* Xanh lá cây */
             position: absolute;
             left: 0;
             top: 2px;
@@ -127,7 +130,7 @@
 
         /* === CTA BANNER === */
         .cta-banner {
-            background-color: var(--secondary-color);
+            background-color: var(--primary-light);
             border-left: 5px solid var(--accent-color);
             padding: 25px;
             margin: 30px 0;
@@ -145,7 +148,7 @@
             border: none;
         }
         .btn-accent:hover {
-            background-color: #e65c00;
+            background-color: #E68A00;
             color: #fff;
         }
 
@@ -168,14 +171,14 @@
             top: 0;
             width: 15px;
             height: 15px;
-            background-color: var(--accent-color);
+            background-color: var(--primary-color); /* Xanh lá cây */
             border-radius: 50%;
             border: 3px solid #fff;
-            box-shadow: 0 0 0 2px var(--primary-color);
+            box-shadow: 0 0 0 2px var(--primary-light);
         }
         .timeline h5 {
             margin-bottom: 5px;
-            color: var(--accent-color);
+            color: var(--primary-color);
         }
 
         /* === SIDEBAR & FORM === */
@@ -188,10 +191,10 @@
             border: 1px solid #e0e0e0;
             padding: 25px;
             border-radius: 8px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.03);
         }
         .contact-form-box h4 {
-            background-color: var(--primary-color);
+            background-color: var(--primary-color); /* Xanh lá cây */
             color: #fff;
             margin: -25px -25px 20px -25px;
             padding: 15px 25px;
@@ -199,23 +202,32 @@
             font-size: 1.25rem;
             text-align: center;
         }
+        .btn-primary-green {
+            background-color: var(--primary-color);
+            color: #fff;
+            border: none;
+        }
+        .btn-primary-green:hover {
+            background-color: #2E7D32;
+            color: #fff;
+        }
         .process-steps {
             font-size: 0.85rem;
             text-align: center;
             margin-top: 15px;
-            color: #666;
+            color: var(--text-muted);
         }
 
         /* === FOOTER === */
         footer {
-            background-color: var(--primary-color);
-            color: #fff;
+            background-color: #212121; /* Giữ màu đen để footer sang trọng và tách biệt */
+            color: #BDBDBD;
             padding: 50px 0 20px;
             margin-top: 60px;
         }
         footer h5 {
             color: #fff;
-            border-bottom: 2px solid var(--accent-color);
+            border-bottom: 2px solid var(--primary-color); /* Điểm nhấn xanh lá cây */
             padding-bottom: 10px;
             display: inline-block;
             margin-bottom: 20px;
@@ -225,14 +237,14 @@
             margin-bottom: 10px;
         }
         footer a {
-            color: #ccc;
+            color: #BDBDBD;
             text-decoration: none;
         }
         footer a:hover {
-            color: var(--accent-color);
+            color: var(--primary-light);
         }
         .footer-bottom {
-            border-top: 1px solid rgba(255,255,255,0.1);
+            border-top: 1px solid #424242;
             padding-top: 20px;
             margin-top: 30px;
             font-size: 0.85rem;
@@ -260,7 +272,7 @@
             border-radius: 50px;
             color: #fff;
             text-decoration: none;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
             transition: all 0.3s ease;
         }
         .float-btn:hover {
@@ -268,7 +280,7 @@
             color: #fff;
         }
         .btn-zalo { background-color: #0088FF; width: 50px; height: 50px; font-size: 24px;}
-        .btn-call { background-color: #28a745; width: 50px; height: 50px; font-size: 24px; animation: pulse 2s infinite; }
+        .btn-call { background-color: var(--primary-color); width: 50px; height: 50px; font-size: 24px; animation: pulse 2s infinite; }
         .btn-quote-float { background-color: var(--accent-color); padding: 12px 25px; font-weight: bold; }
         
         .regional-hotlines {
@@ -277,16 +289,16 @@
             border-radius: 8px;
             padding: 10px;
             box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-            display: none; /* Hide by default, can be toggled via JS if needed, or shown as hover */
+            display: none; /* Hide by default */
         }
         .floating-buttons:hover .regional-hotlines {
             display: block; /* Simple hover to show regional hotlines */
         }
 
         @keyframes pulse {
-            0% { box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.7); }
-            70% { box-shadow: 0 0 0 15px rgba(40, 167, 69, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(40, 167, 69, 0); }
+            0% { box-shadow: 0 0 0 0 rgba(56, 142, 60, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(56, 142, 60, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(56, 142, 60, 0); }
         }
 
         /* Responsive Adjustments */
@@ -302,11 +314,11 @@
     <div class="top-bar d-none d-lg-block">
         <div class="container d-flex justify-content-between align-items-center">
             <div>
-                <i class="fa-solid fa-phone me-2"></i> Hotline 24/7: <a href="tel:1900xxxx">1900 XXXX</a> |
-                <i class="fa-solid fa-envelope ms-2 me-2"></i> Email: <a href="mailto:contact@company.com">contact@company.com</a>
+                <i class="fa-solid fa-phone me-2"></i> Hotline 24/7: <a href="tel:1900xxxx">1800 XXXX</a> |
+                <i class="fa-solid fa-envelope ms-2 me-2"></i> Email: <a href="mailto:lab@servicecorp.vn">lab@servicecorp.vn</a>
             </div>
             <div>
-                <button class="btn btn-sm btn-outline-light"><i class="fa-solid fa-search"></i> Tra cứu chứng nhận</button>
+                <button class="btn btn-sm btn-outline-success"><i class="fa-solid fa-search"></i> Tra cứu chứng nhận</button>
             </div>
         </div>
     </div>
@@ -315,7 +327,7 @@
         <div class="container">
             <nav class="navbar navbar-expand-lg navbar-light py-3">
                 <a class="navbar-brand" href="#">
-                    <img src="https://placehold.co/200x60?text=LOGO+COMPANY&font=roboto" alt="Company Logo">
+                    <img src="https://placehold.co/200x60?text=SERVICE+CORP&font=roboto&clr=388E3C" alt="Service Corp Logo">
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
@@ -324,25 +336,16 @@
                 <div class="collapse navbar-collapse" id="mainNav">
                     <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
                         <li class="nav-item"><a class="nav-link" href="#">Giới thiệu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Chứng nhận</a></li>
                         <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown1" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Chứng nhận quốc tế
-                            </a>
-                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown1">
-                                <li><a class="dropdown-item" href="#">ISO 9001</a></li>
-                                <li><a class="dropdown-item" href="#">ISO 14001</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown2" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                                 Dịch vụ
                             </a>
-                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown2">
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
                                 <li><a class="dropdown-item" href="#">Kiểm nghiệm hóa chất</a></li>
                                 <li><a class="dropdown-item" href="#">Chứng nhận sản phẩm</a></li>
                             </ul>
                         </li>
-                        <li class="nav-item"><a class="nav-link" href="#">Đào tạo</a></li>
                         <li class="nav-item"><a class="nav-link" href="#">Tài liệu</a></li>
                         <li class="nav-item"><a class="nav-link" href="#">Khách hàng</a></li>
                         <li class="nav-item"><a class="nav-link" href="#">Liên hệ</a></li>
@@ -369,90 +372,90 @@
             
             <div class="col-lg-8 article-content">
                 
-                <h1 class="mb-4">Dịch Vụ Kiểm Nghiệm Hóa Chất Công Nghiệp: Minh Bạch, Chính Xác, Hợp Pháp</h1>
+                <h1 class="mb-4">Dịch Vụ Kiểm Nghiệm Hóa Chất Công Nghiệp: Uy Tín, Chính Xác, Giải Pháp Toàn Diện</h1>
                 
-                <p class="lead">Dịch vụ kiểm nghiệm hóa chất công nghiệp giúp doanh nghiệp xác định chính xác thành phần, nồng độ và các chỉ tiêu lý hóa của sản phẩm. Chúng tôi cam kết cung cấp kết quả thử nghiệm minh bạch, nhanh chóng và tuân thủ tuyệt đối các quy định pháp luật hiện hành.</p>
+                <p class="lead">Chúng tôi mang đến giải pháp kiểm nghiệm hóa chất công nghiệp vượt trội, cam kết tính minh bạch, độ chính xác cao và sự tuân thủ nghiêm ngặt các quy định pháp luật. Đội ngũ chuyên gia và hệ thống phòng thí nghiệm hiện đại của chúng tôi đảm bảo mang lại kết quả đáng tin cậy cho doanh nghiệp.</p>
 
                 <div class="cta-banner">
                     <div>
-                        <h5 class="mb-1">Bạn cần phân tích mẫu hóa chất ngay hôm nay?</h5>
-                        <p class="mb-0 text-muted">Nhận kết quả nhanh chóng với chi phí tối ưu nhất.</p>
+                        <h5 class="mb-1">Cần phân tích mẫu hóa chất ngay?</h5>
+                        <p class="mb-0 text-muted">Nhận kết quả nhanh chóng, tối ưu hóa quy trình.</p>
                     </div>
                     <div>
-                        <button class="btn btn-accent me-2" onclick="document.getElementById('name').focus();"><i class="fa-solid fa-paper-plane"></i> Gửi mẫu ngay</button>
+                        <button class="btn btn-accent me-2" onclick="document.getElementById('name').focus();"><i class="fa-solid fa-paper-plane"></i> Liên hệ ngay</button>
                         <button class="btn btn-success"><i class="fa-solid fa-file-invoice-dollar"></i> Nhận báo giá</button>
                     </div>
                 </div>
 
                 <section id="section1">
-                    <h2>1. Kiểm nghiệm hóa chất công nghiệp là gì?</h2>
+                    <h2>1. Tổng quan về kiểm nghiệm hóa chất công nghiệp</h2>
                     <img src="https://placehold.co/800x350?text=Kiem+Nghiem+Hoa+Chat" alt="Kiểm nghiệm hóa chất" class="section-img">
-                    <p>Kiểm nghiệm hóa chất công nghiệp là quá trình phân tích trong phòng thí nghiệm nhằm xác định các đặc tính lý học, hóa học và thành phần cấu tạo của một chất hoặc hỗn hợp chất. Quá trình này sử dụng các phương pháp tiêu chuẩn quốc gia (TCVN) hoặc quốc tế (ISO, ASTM) cùng trang thiết bị hiện đại.</p>
-                    <p>Việc kiểm nghiệm không chỉ giúp đánh giá chất lượng nguyên liệu đầu vào, kiểm soát quá trình sản xuất mà còn là cơ sở pháp lý bắt buộc để sản phẩm được phép lưu hành trên thị trường, xuất nhập khẩu và đảm bảo an toàn cho người sử dụng cũng như môi trường.</p>
+                    <p>Kiểm nghiệm hóa chất công nghiệp là quy trình phân tích và đánh giá thành phần, tính chất lý hóa của các loại hóa chất phục vụ cho hoạt động sản xuất, kinh doanh. Quá trình này được thực hiện tại các phòng thí nghiệm tiêu chuẩn, sử dụng các phương pháp phân tích tiên tiến và trang thiết bị hiện đại.</p>
+                    <p>Việc kiểm nghiệm không chỉ giúp doanh nghiệp kiểm soát chất lượng nguyên liệu đầu vào và sản phẩm đầu ra mà còn là cơ sở pháp lý bắt buộc để sản phẩm được lưu thông trên thị trường, xuất nhập khẩu, đảm bảo an toàn cho con người và môi trường. Đây là một bước không thể thiếu trong quy trình quản lý chất lượng và tuân thủ các quy định hiện hành.</p>
                 </section>
 
                 <section id="section2">
-                    <h2>2. Trường hợp nào bắt buộc cần kiểm nghiệm?</h2>
-                    <img src="https://placehold.co/800x350?text=Truong+Hop+Kiem+Nghiem" alt="Trường hợp kiểm nghiệm" class="section-img">
+                    <h2>2. Các trường hợp bắt buộc phải kiểm nghiệm</h2>
+                    <img src="https://placehold.co/800x350?text=Truong+Hop+Bat+Buoc" alt="Các trường hợp cần kiểm nghiệm" class="section-img">
                     <ul class="custom-list">
-                        <li><strong>Công bố hợp quy sản phẩm:</strong> Bắt buộc trước khi đưa hóa chất vào lưu thông trên thị trường theo quy định của Bộ Công Thương.</li>
-                        <li><strong>Thủ tục xuất nhập khẩu (Hải quan):</strong> Xác định mã HS code, chứng minh nguồn gốc và thành phần an toàn của lô hàng.</li>
-                        <li><strong>Kiểm soát chất lượng (QC):</strong> Giám sát chất lượng nguyên liệu đầu vào và thành phẩm đầu ra của nhà máy.</li>
-                        <li><strong>Giải quyết tranh chấp thương mại:</strong> Cung cấp bằng chứng pháp lý độc lập về chất lượng hàng hóa khi có khiếu nại.</li>
-                        <li><strong>Xin giấy phép môi trường:</strong> Phân tích thành phần hóa chất độc hại để xây dựng phương án xử lý chất thải.</li>
+                        <li><strong>Công bố hợp quy sản phẩm:</strong> Bắt buộc theo quy định trước khi sản phẩm được phép lưu hành.</li>
+                        <li><strong>Thủ tục hải quan (Xuất nhập khẩu):</strong> Xác định mã HS, thành phần và tính an toàn của lô hàng.</li>
+                        <li><strong>Kiểm soát chất lượng (QC):</strong> Đảm bảo sự ổn định và tuân thủ các tiêu chuẩn chất lượng.</li>
+                        <li><strong>Giải quyết tranh chấp:</strong> Cung cấp bằng chứng pháp lý tin cậy khi có khiếu nại về chất lượng.</li>
+                        <li><strong>Yêu cầu môi trường:</strong> Phân tích các thành phần độc hại để xây dựng phương án xử lý.</li>
                     </ul>
                 </section>
 
                 <section id="section3">
                     <h2>3. Các chỉ tiêu kiểm nghiệm phổ biến</h2>
-                    <img src="https://placehold.co/800x350?text=Chi+Tieu+Phan+Tich" alt="Chỉ tiêu kiểm nghiệm" class="section-img">
+                    <img src="https://placehold.co/800x350?text=Chi+Tieu+Kiem+Nghiem" alt="Các chỉ tiêu kiểm nghiệm" class="section-img">
                     <ul class="custom-list">
-                        <li><strong>Chỉ tiêu lý hóa cơ bản:</strong> Độ ẩm, độ pH, tỷ trọng, độ nhớt, điểm chớp cháy, điểm sôi, điểm nóng chảy.</li>
-                        <li><strong>Định lượng thành phần chính:</strong> Hàm lượng hoạt chất, độ tinh khiết của hóa chất vô cơ và hữu cơ.</li>
-                        <li><strong>Phân tích kim loại nặng:</strong> Chì (Pb), Thủy ngân (Hg), Asen (As), Cadimi (Cd)... bằng phương pháp ICP-OES/MS.</li>
-                        <li><strong>Phát hiện tạp chất độc hại:</strong> Formaldehyde, VOCs, dư lượng dung môi hữu cơ.</li>
+                        <li><strong>Chỉ tiêu lý hóa cơ bản:</strong> Độ pH, độ ẩm, tỷ trọng, độ nhớt, điểm sôi, điểm nóng chảy.</li>
+                        <li><strong>Hàm lượng hoạt chất:</strong> Định lượng chính xác thành phần chính trong hóa chất.</li>
+                        <li><strong>Tạp chất và kim loại nặng:</strong> Phát hiện chì, thủy ngân, asen, và các hợp chất độc hại khác.</li>
+                        <li><strong>Định danh hóa chất:</strong> Xác định chính xác loại hóa chất và cấu trúc phân tử.</li>
                     </ul>
                 </section>
 
                 <section id="section4">
-                    <h2>4. Lý do chọn dịch vụ của chúng tôi</h2>
+                    <h2>4. Vì sao doanh nghiệp chọn chúng tôi?</h2>
                     <ul class="custom-list mt-3">
-                        <li><strong>Phòng LAB đạt chuẩn ISO/IEC 17025:</strong> Đảm bảo năng lực kỹ thuật và độ tin cậy của kết quả thử nghiệm trên toàn cầu.</li>
-                        <li><strong>Được chỉ định bởi cơ quan nhà nước:</strong> Kết quả có giá trị pháp lý để thực hiện các thủ tục công bố, hải quan.</li>
-                        <li><strong>Trang thiết bị hiện đại:</strong> Sở hữu hệ thống máy GC-MS, HPLC, ICP-MS nhập khẩu từ Mỹ, Nhật Bản.</li>
-                        <li><strong>Thời gian trả kết quả nhanh:</strong> Có dịch vụ test nhanh (Express) đáp ứng tiến độ gấp của doanh nghiệp.</li>
-                        <li><strong>Bảo mật thông tin:</strong> Cam kết bảo mật tuyệt đối công thức và thông tin sản phẩm của khách hàng.</li>
+                        <li><strong>Phòng LAB chuẩn ISO/IEC 17025:</strong> Đảm bảo năng lực kỹ thuật và độ tin cậy của kết quả.</li>
+                        <li><strong>Được chỉ định chính thức:</strong> Kết quả có giá trị pháp lý cho các thủ tục hành chính.</li>
+                        <li><strong>Trang thiết bị hiện đại:</strong> Sử dụng các công nghệ phân tích tiên tiến nhất.</li>
+                        <li><strong>Thời gian nhanh chóng:</strong> Cung cấp dịch vụ kiểm nghiệm cấp tốc đáp ứng yêu cầu gấp.</li>
+                        <li><strong>Bảo mật thông tin:</strong> Cam kết tuyệt mật về công thức và thông tin sản phẩm.</li>
                     </ul>
                 </section>
 
                 <div class="cta-banner mt-4 mb-5">
                     <div>
-                        <h5 class="mb-1">Đừng để thủ tục làm chậm tiến độ kinh doanh của bạn!</h5>
-                        <p class="mb-0 text-muted">Liên hệ ngay để được chuyên gia tư vấn chỉ tiêu phù hợp.</p>
+                        <h5 class="mb-1">Giải pháp kiểm nghiệm toàn diện cho doanh nghiệp!</h5>
+                        <p class="mb-0 text-muted">Liên hệ ngay để nhận sự hỗ trợ từ chuyên gia.</p>
                     </div>
                     <div>
-                        <button class="btn btn-accent" onclick="document.getElementById('name').focus();"><i class="fa-solid fa-headset"></i> Yêu cầu tư vấn miễn phí</button>
+                        <button class="btn btn-accent" onclick="document.getElementById('name').focus();"><i class="fa-solid fa-headset"></i> Yêu cầu tư vấn</button>
                     </div>
                 </div>
 
                 <section id="section5">
-                    <h2>5. Quy trình kiểm nghiệm chuyên nghiệp</h2>
+                    <h2>5. Quy trình kiểm nghiệm chuyên nghiệp 4 bước</h2>
                     <ul class="timeline mt-4">
                         <li>
-                            <h5>Bước 1: Tiếp nhận & Tư vấn</h5>
-                            <p>Khách hàng cung cấp thông tin mẫu. Chuyên viên đánh giá và tư vấn các chỉ tiêu cần phân tích cho phù hợp với mục đích sử dụng và tiết kiệm chi phí.</p>
+                            <h5>Bước 1: Tiếp nhận và Tư vấn</h5>
+                            <p>Tiếp nhận yêu cầu, phân tích thông tin mẫu, tư vấn các chỉ tiêu phù hợp và tiết kiệm nhất.</p>
                         </li>
                         <li>
-                            <h5>Bước 2: Nhận mẫu & Báo giá</h5>
-                            <p>Ký kết hợp đồng và nhận mẫu trực tiếp tại văn phòng hoặc qua đường bưu điện. Mẫu được mã hóa để đảm bảo tính khách quan.</p>
+                            <h5>Bước 2: Gửi mẫu và Ký hợp đồng</h5>
+                            <p>Mẫu được gửi trực tiếp hoặc qua bưu điện, ký kết hợp đồng và thực hiện mã hóa mẫu.</p>
                         </li>
                         <li>
-                            <h5>Bước 3: Phân tích tại Phòng thí nghiệm</h5>
-                            <p>Tiến hành thử nghiệm mẫu theo phương pháp tiêu chuẩn đã thống nhất dưới sự giám sát nghiêm ngặt của hệ thống quản lý chất lượng.</p>
+                            <h5>Bước 3: Phân tích và Thử nghiệm</h5>
+                            <p>Tiến hành phân tích theo các phương pháp tiêu chuẩn trong môi trường kiểm soát nghiêm ngặt.</p>
                         </li>
                         <li>
-                            <h5>Bước 4: Trả kết quả (Cấp chứng thư)</h5>
-                            <p>Phát hành phiếu kết quả thử nghiệm (bản cứng và bản mềm). Hỗ trợ tư vấn giải đáp kết quả và các thủ tục pháp lý tiếp theo nếu có.</p>
+                            <h5>Bước 4: Cấp chứng thư kết quả</h5>
+                            <p>Ban hành phiếu kết quả thử nghiệm (bản cứng và bản mềm), hỗ trợ giải đáp và tư vấn pháp lý.</p>
                         </li>
                     </ul>
                 </section>
@@ -463,36 +466,36 @@
                         <div class="accordion-item">
                             <h2 class="accordion-header" id="headingOne">
                                 <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                    Thời gian nhận kết quả kiểm nghiệm là bao lâu?
+                                    Thời gian nhận kết quả là bao lâu?
                                 </button>
                             </h2>
                             <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Thông thường, thời gian trả kết quả từ <strong>3 đến 7 ngày làm việc</strong> tùy thuộc vào độ phức tạp của chỉ tiêu. Chúng tôi cũng có dịch vụ làm nhanh (1-2 ngày) cho các trường hợp khẩn cấp.
+                                    Thời gian nhận kết quả thường từ <strong>3 đến 7 ngày làm việc</strong>, tùy thuộc vào độ phức tạp của chỉ tiêu. Có dịch vụ kiểm nghiệm nhanh trong 1-2 ngày.
                                 </div>
                             </div>
                         </div>
                         <div class="accordion-item">
                             <h2 class="accordion-header" id="headingTwo">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                    Lượng mẫu cần gửi để phân tích là bao nhiêu?
+                                    Lượng mẫu cần gửi là bao nhiêu?
                                 </button>
                             </h2>
                             <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Lượng mẫu yêu cầu phụ thuộc vào số lượng chỉ tiêu cần test. Trung bình, bạn cần gửi từ <strong>100g đến 500g</strong> (đối với mẫu rắn) hoặc <strong>100ml đến 500ml</strong> (đối với mẫu lỏng). Chuyên viên sẽ hướng dẫn chi tiết khi tiếp nhận.
+                                    Lượng mẫu yêu cầu phụ thuộc vào các chỉ tiêu cụ thể. Chuyên viên sẽ hướng dẫn chi tiết lượng mẫu cần thiết khi tiếp nhận.
                                 </div>
                             </div>
                         </div>
                         <div class="accordion-item">
                             <h2 class="accordion-header" id="headingThree">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                                    Phiếu kết quả có giá trị quốc tế không?
+                                    Kết quả kiểm nghiệm có giá trị pháp lý không?
                                 </button>
                             </h2>
                             <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Có. Phòng thí nghiệm của chúng tôi đạt chứng nhận ISO/IEC 17025 và mang dấu công nhận ILAC-MRA. Kết quả thử nghiệm được thừa nhận rộng rãi trên toàn cầu, phục vụ tốt cho mục đích xuất khẩu.
+                                    Có. Phiếu kết quả do chúng tôi cấp đạt chuẩn ISO/IEC 17025 và được thừa nhận rộng rãi, phục vụ hiệu quả cho các thủ tục pháp lý.
                                 </div>
                             </div>
                         </div>
@@ -506,44 +509,42 @@
                         <form id="quoteForm" class="needs-validation" novalidate>
                             <div class="mb-3">
                                 <label for="name" class="form-label">Họ và tên <span class="text-danger">*</span></label>
-                                <input type="text" class="form-control" id="name" required placeholder="Nhập họ tên của bạn">
-                                <div class="invalid-feedback">Vui lòng nhập họ tên.</div>
+                                <input type="text" class="form-control" id="name" required placeholder="Họ và tên">
+                                <div class="invalid-feedback">Vui lòng nhập họ và tên.</div>
                             </div>
                             <div class="mb-3">
                                 <label for="phone" class="form-label">Số điện thoại <span class="text-danger">*</span></label>
-                                <input type="tel" class="form-control" id="phone" required placeholder="Nhập số điện thoại">
-                                <div class="invalid-feedback">Vui lòng nhập số điện thoại liên hệ.</div>
+                                <input type="tel" class="form-control" id="phone" required placeholder="Số điện thoại">
+                                <div class="invalid-feedback">Vui lòng nhập số điện thoại.</div>
                             </div>
                             <div class="mb-3">
-                                <label for="region" class="form-label">Khu vực / Tỉnh thành <span class="text-danger">*</span></label>
+                                <label for="region" class="form-label">Khu vực <span class="text-danger">*</span></label>
                                 <select class="form-select" id="region" required>
-                                    <option value="" selected disabled>Chọn khu vực của bạn...</option>
-                                    <option value="mb">Miền Bắc (Hà Nội, Hải Phòng...)</option>
-                                    <option value="mt">Miền Trung (Đà Nẵng...)</option>
-                                    <option value="mn">Miền Nam (TP.HCM, Bình Dương...)</option>
+                                    <option value="" selected disabled>Chọn khu vực...</option>
+                                    <option value="mb">Miền Bắc</option>
+                                    <option value="mt">Miền Trung</option>
+                                    <option value="mn">Miền Nam</option>
                                 </select>
                                 <div class="invalid-feedback">Vui lòng chọn khu vực.</div>
                             </div>
                             <div class="mb-3">
                                 <label for="company" class="form-label">Tên công ty <span class="text-danger">*</span></label>
-                                <input type="text" class="form-control" id="company" required placeholder="Tên doanh nghiệp của bạn">
+                                <input type="text" class="form-control" id="company" required placeholder="Tên công ty">
                                 <div class="invalid-feedback">Vui lòng nhập tên công ty.</div>
                             </div>
                             <div class="mb-3">
-                                <label for="needs" class="form-label">Nhu cầu kiểm nghiệm / Tên mẫu</label>
-                                <textarea class="form-control" id="needs" rows="3" placeholder="Ví dụ: Cần phân tích thành phần sơn, dung môi..."></textarea>
+                                <label for="needs" class="form-label">Nhu cầu kiểm nghiệm / Mẫu cần test</label>
+                                <textarea class="form-control" id="needs" rows="3" placeholder="Yêu cầu cụ thể..."></textarea>
                             </div>
-                            <button class="btn btn-primary w-100" type="submit" style="background-color: var(--primary-color); border-color: var(--primary-color);">
-                                <i class="fa-solid fa-paper-plane"></i> GỬI LIÊN HỆ
+                            <button class="btn btn-primary-green w-100" type="submit">
+                                <i class="fa-solid fa-paper-plane"></i> GỬI YÊU CẦU
                             </button>
                         </form>
                         
                         <div class="process-steps">
                             <hr>
                             <strong>Quy trình xử lý:</strong><br>
-                            1. Chuyên viên liên hệ (trong 30p) <i class="fa-solid fa-arrow-right mx-1"></i> 
-                            2. Gửi báo giá chi tiết <i class="fa-solid fa-arrow-right mx-1"></i> 
-                            3. Ký Hợp đồng & Nhận mẫu
+                            Tư vấn <i class="fa-solid fa-arrow-right mx-1"></i> Báo giá <i class="fa-solid fa-arrow-right mx-1"></i> Nhận mẫu
                         </div>
                     </div>
                 </div>
@@ -557,29 +558,29 @@
                     <h5>Chi nhánh Miền Bắc</h5>
                     <p><i class="fa-solid fa-location-dot me-2"></i> Tầng 5, Tòa nhà ABC, Quận Cầu Giấy, Hà Nội</p>
                     <p><i class="fa-solid fa-phone me-2"></i> Hotline: <a href="tel:0901234567">0901 234 567</a></p>
-                    <p><i class="fa-solid fa-envelope me-2"></i> Email: mienbac@company.com</p>
+                    <p><i class="fa-solid fa-envelope me-2"></i> Email: mienbac@servicecorp.vn</p>
                 </div>
                 <div class="col-md-4 mb-4">
                     <h5>Chi nhánh Miền Trung</h5>
                     <p><i class="fa-solid fa-location-dot me-2"></i> Số 123 Đường XYZ, Quận Hải Châu, Đà Nẵng</p>
                     <p><i class="fa-solid fa-phone me-2"></i> Hotline: <a href="tel:0902345678">0902 345 678</a></p>
-                    <p><i class="fa-solid fa-envelope me-2"></i> Email: mientrung@company.com</p>
+                    <p><i class="fa-solid fa-envelope me-2"></i> Email: mientrung@servicecorp.vn</p>
                 </div>
                 <div class="col-md-4 mb-4">
                     <h5>Chi nhánh Miền Nam</h5>
                     <p><i class="fa-solid fa-location-dot me-2"></i> Khu Công nghệ cao, Quận 9, TP. Hồ Chí Minh</p>
                     <p><i class="fa-solid fa-phone me-2"></i> Hotline: <a href="tel:0903456789">0903 456 789</a></p>
-                    <p><i class="fa-solid fa-envelope me-2"></i> Email: miennam@company.com</p>
+                    <p><i class="fa-solid fa-envelope me-2"></i> Email: miennam@servicecorp.vn</p>
                 </div>
             </div>
             <div class="footer-bottom">
                 <div>
-                    &copy; 2026 Company Name. All Rights Reserved.
+                    &copy; 2026 Service Corp. All Rights Reserved.
                 </div>
                 <div class="d-flex gap-3 align-items-center">
-                    <img src="https://placehold.co/80x40?text=ILAC-MRA" alt="ILAC" class="bg-white p-1 rounded">
-                    <img src="https://placehold.co/80x40?text=IAF" alt="IAF" class="bg-white p-1 rounded">
-                    <img src="https://placehold.co/80x40?text=ISO+17025" alt="ISO 17025" class="bg-white p-1 rounded">
+                    <img src="https://placehold.co/80x40?text=ILAC-MRA&font=roboto" alt="ILAC" class="bg-white p-1 rounded">
+                    <img src="https://placehold.co/80x40?text=IAF&font=roboto" alt="IAF" class="bg-white p-1 rounded">
+                    <img src="https://placehold.co/80x40?text=ISO+17025&font=roboto" alt="ISO 17025" class="bg-white p-1 rounded">
                 </div>
             </div>
         </div>
@@ -599,7 +600,7 @@
         <a href="https://zalo.me/0901234567" target="_blank" class="float-btn btn-zalo">
             <span class="fs-6 fw-bold">Zalo</span>
         </a>
-        <a href="tel:1900xxxx" class="float-btn btn-call">
+        <a href="tel:1800xxxx" class="float-btn btn-call">
             <i class="fa-solid fa-phone"></i>
         </a>
     </div>
@@ -624,7 +625,7 @@
                         } else {
                             // If valid, prevent default submission for demonstration purposes
                             event.preventDefault();
-                            alert('Cảm ơn bạn! Thông tin yêu cầu báo giá đã được gửi thành công. Chuyên viên của chúng tôi sẽ liên hệ lại trong thời gian sớm nhất.');
+                            alert('Cảm ơn bạn! Thông tin đã được gửi. Chúng tôi sẽ liên hệ lại trong thời gian sớm nhất.');
                             form.reset();
                             form.classList.remove('was-validated');
                             return;
